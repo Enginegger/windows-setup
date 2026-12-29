@@ -8,3 +8,6 @@ KVN: https://github.com/andrascii/monkey-village-releases/releases/latest/downlo
 Text editor: https://www.sublimetext.com/download
 
 messengers: https://web.telegram.org https://web.max.ru
+
+
+start of programmer's stuff : https://git-scm.com/install/windows
